@@ -41,12 +41,25 @@ R2=39 KΩ
 
   **CIRCUIT DIAGRAM**
 
+  <img width="407" height="252" alt="image" src="https://github.com/user-attachments/assets/039f1cc8-2530-4b90-b6be-0f8b39d97ef4" />
+
+  <img width="472" height="487" alt="image" src="https://github.com/user-attachments/assets/43b2ef45-1259-4f37-ba1d-a97436648751" />
+
+
+
 
   **MODEL GRAPH:**
 
+<img width="407" height="301" alt="image" src="https://github.com/user-attachments/assets/cc8691aa-d820-42ab-9ffb-1351b5801b7f" />
+
+<img width="943" height="1280" alt="image" src="https://github.com/user-attachments/assets/c5b76723-f82b-4f68-bf27-3246665d0eab" />
+
+
 
   **TABULATION:**
- 
+
+ <img width="485" height="268" alt="image" src="https://github.com/user-attachments/assets/46a7b5e3-f6a2-4286-8561-e41449f2a07c" />
+
 
 **MODEL CALCULATION:**
 
